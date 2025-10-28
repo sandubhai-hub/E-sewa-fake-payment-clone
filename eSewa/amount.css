@@ -1,0 +1,183 @@
+/* Amount page specific styles */
+
+.recipient-info {
+    background-color: #1e2a38;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.recipient-info h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.recipient-info p {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.editable-name {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.edit-button {
+    background: none;
+    border: none;
+    color: #4CAF50;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.name-edit-container {
+    margin-bottom: 15px;
+}
+
+#name-input {
+    background-color: #2e3a48;
+    border: 1px solid #4CAF50;
+    border-radius: 5px;
+    color: white;
+    padding: 8px 10px;
+    width: 70%;
+    margin-right: 10px;
+}
+
+.save-button {
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.escrow-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.question-icon {
+    color: #4CAF50;
+    margin-right: 10px;
+}
+
+/* Toggle switch styles */
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #2e3a48;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+    background-color: #4CAF50;
+}
+
+input:checked + .toggle-slider:before {
+    transform: translateX(26px);
+}
+
+/* Amount display styles */
+.amount-container {
+    padding: 20px 0;
+    border-top: 1px solid #2e3a48;
+    border-bottom: 1px solid #2e3a48;
+    margin-bottom: 20px;
+}
+
+.amount-label {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.amount-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.currency-symbol {
+    margin-right: 10px;
+}
+
+/* Keypad styles */
+.keypad-container {
+    margin-bottom: 20px;
+}
+
+.keypad-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.keypad-button {
+    background-color: #2e3a48;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.keypad-button:hover {
+    background-color: #3e4a58;
+}
+
+.keypad-button:active {
+    background-color: #4e5a68;
+}
+
+.delete-button {
+    font-size: 20px;
+}
+
+#continue-button {
+    margin-top: 30px;
+}

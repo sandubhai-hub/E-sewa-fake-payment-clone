@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Details - eSewa</title>
+    <link rel="stylesheet" href="details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #121212; color: white;">
+    <div class="app-container">
+        <div class="header">
+            <button class="back-button"><i class="fas fa-arrow-left"></i></button>
+            <h1>Transaction Details</h1>
+            <div class="header-actions">
+                <button class="pdf-button"><i class="fas fa-file-pdf"></i></button>
+                <button class="menu-button"><i class="fas fa-ellipsis-vertical"></i></button>
+            </div>
+        </div>
+        
+        <div class="balance-container">
+            <div class="balance-icon">
+                <i class="fas fa-wallet"></i>
+            </div>
+            <div class="balance-info">
+                <h2>NPR XXXX.XX</h2>
+                <p>Balance</p>
+            </div>
+            <div class="refresh-icon">
+                <i class="fas fa-sync-alt"></i>
+            </div>
+        </div>
+        
+        <div class="transaction-container">
+            <div class="transaction-header">
+                <div class="transaction-icon">
+                    <i class="fas fa-arrow-up"></i>
+                </div>
+                <div class="transaction-type">
+                    <h3>Send Money</h3>
+                    <p id="transaction-date">2025-09-21 01:27 PM</p>
+                </div>
+                <div class="transaction-amount">
+                    <span class="amount-negative">1.00</span>
+                </div>
+            </div>
+            
+            <div class="transaction-status">
+                <button class="status-complete">Complete</button>
+            </div>
+            
+            <hr class="divider">
+            
+            <div class="transaction-details">
+                <div class="detail-row">
+                    <div class="detail-label">Amount (NPR):</div>
+                    <div class="detail-value" id="detail-amount">1</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Transaction Code:</div>
+                    <div class="detail-value" id="detail-code">13L424H</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Processed By:</div>
+                    <div class="detail-value" id="detail-processed-by">9763453235</div>
+                </div>
+            </div>
+            
+            <hr class="divider">
+            
+            <div class="transaction-details">
+                <div class="detail-row">
+                    <div class="detail-label">Purpose:</div>
+                    <div class="detail-value" id="detail-purpose">Bill sharing</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Receiver Name:</div>
+                    <div class="detail-value" id="detail-receiver-name">Bhagawati Gyawali</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Payment Method:</div>
+                    <div class="detail-value">eSewa Wallet</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Receiver Esewa Id:</div>
+                    <div class="detail-value" id="detail-receiver-id">9861440203</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Remarks:</div>
+                    <div class="detail-value" id="detail-remarks">Ggg</div>
+                </div>
+                
+                <div class="detail-row">
+                    <div class="detail-label">Initiator Name:</div>
+                    <div class="detail-value" id="detail-initiator">Sandesh Paudel</div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="done-button" id="done-button">DONE</button>
+        
+        <button class="issue-button" id="issue-button">RAISE ISSUE</button>
+        
+        <div class="category-container">
+            <div class="category-icon">
+                <i class="fas fa-th-large"></i>
+            </div>
+            <div class="category-info">
+                <h3>Others</h3>
+                <p>This will help organize your expenses.</p>
+            </div>
+            <div class="change-link">
+                Change <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+    </div>
+    
+    <script src="details.js"></script>
+</body>
+</html>

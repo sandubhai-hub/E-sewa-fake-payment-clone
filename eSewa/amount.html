@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eSewa Money Transfer - Amount</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="amount.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <button class="back-button">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <h1>Send Money</h1>
+            <button class="info-button">
+                <i class="fas fa-info-circle"></i>
+            </button>
+        </div>
+
+        <div class="balance-container">
+            <div class="balance-info">
+                <div class="wallet-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+                <div class="balance-text">
+                    <h2>NPR <span id="balance-amount">40.00</span></h2>
+                    <p>Balance</p>
+                </div>
+            </div>
+            <div class="refresh-icon">
+                <i class="fas fa-sync-alt"></i>
+            </div>
+        </div>
+
+        <div class="recipient-info">
+            <div class="editable-name">
+                <h3 id="recipient-name">Bh***** Gyawali</h3>
+                <button id="edit-name-btn" class="edit-button">
+                    <i class="fas fa-edit"></i>
+                </button>
+            </div>
+            <div id="name-edit-container" class="name-edit-container" style="display: none;">
+                <input type="text" id="name-input" placeholder="Enter recipient name">
+                <button id="save-name-btn" class="save-button">Save</button>
+            </div>
+            <p>eSewa ID - <span id="recipient-id">+9779861440203</span></p>
+            
+            <div class="escrow-option">
+                <span>Use eScrow Service</span>
+                <div class="question-icon">
+                    <i class="fas fa-question-circle"></i>
+                </div>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="escrow-toggle">
+                    <span class="toggle-slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="amount-container">
+            <div class="amount-label">Send Amount</div>
+            <div class="amount-display">
+                <div class="currency-symbol">रु.</div>
+                <div id="amount-value">00.00</div>
+            </div>
+        </div>
+
+        <div class="keypad-container">
+            <div class="keypad-row">
+                <button class="keypad-button" data-value="1">1</button>
+                <button class="keypad-button" data-value="2">2</button>
+                <button class="keypad-button" data-value="3">3</button>
+            </div>
+            <div class="keypad-row">
+                <button class="keypad-button" data-value="4">4</button>
+                <button class="keypad-button" data-value="5">5</button>
+                <button class="keypad-button" data-value="6">6</button>
+            </div>
+            <div class="keypad-row">
+                <button class="keypad-button" data-value="7">7</button>
+                <button class="keypad-button" data-value="8">8</button>
+                <button class="keypad-button" data-value="9">9</button>
+            </div>
+            <div class="keypad-row">
+                <button class="keypad-button" data-value=".">.</button>
+                <button class="keypad-button" data-value="0">0</button>
+                <button class="keypad-button delete-button" data-value="delete">
+                    <i class="fas fa-backspace"></i>
+                </button>
+            </div>
+        </div>
+
+        <button id="continue-button" class="proceed-button">CONTINUE</button>
+    </div>
+
+    <script src="amount.js"></script>
+</body>
+</html>

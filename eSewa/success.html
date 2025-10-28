@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Success - eSewa</title>
+    <link rel="stylesheet" href="success.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #121212; color: white;">
+    <div class="app-container">
+        <div class="header">
+            <button class="back-button"><i class="fas fa-arrow-left"></i></button>
+            <h1>Transaction</h1>
+            <div class="header-actions">
+                <button class="pdf-button"><i class="fas fa-file-pdf"></i></button>
+                <button class="menu-button"><i class="fas fa-ellipsis-vertical"></i></button>
+            </div>
+        </div>
+        
+        <div class="success-container">
+            <div class="success-message">
+                <h2>Payment Successful !</h2>
+            </div>
+            
+            <div class="success-icon">
+                <div class="check-circle">
+                    <i class="fas fa-check"></i>
+                </div>
+            </div>
+            
+            <div class="amount-display">
+                <h3>NPR <span id="transaction-amount">1.00</span></h3>
+                <p>Fund Transferred to <span id="recipient-name">Bhagawati Gyawali</span></p>
+                <p id="transaction-date">21 SEP, 2025 01:27 PM</p>
+            </div>
+            
+            <div class="view-details">
+                <a href="#" class="details-link">
+                    View Details <i class="fas fa-chevron-right"></i>
+                </a>
+            </div>
+            
+            <div class="transaction-code">
+                <div class="code-label">Transaction Code</div>
+                <div class="code-value">
+                    <span id="transaction-id">13L424H</span>
+                    <button class="copy-button"><i class="far fa-copy"></i></button>
+                </div>
+            </div>
+            
+            <button class="proceed-button" id="done-button">DONE</button>
+        </div>
+        
+        <div class="ad-container">
+            <i class="fas fa-bullhorn" style="color: #555; font-size: 24px;"></i>
+        </div>
+    </div>
+    
+    <script src="success.js"></script>
+</body>
+</html>

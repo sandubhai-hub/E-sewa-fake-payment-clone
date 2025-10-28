@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eSewa Transaction Confirmation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="confirmation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <button class="back-button">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <h1>Transaction Details</h1>
+            <button class="info-button">
+                <i class="fas fa-info-circle"></i>
+            </button>
+        </div>
+
+        <div class="confirmation-container">
+            <div class="transaction-icon">
+                <i class="fas fa-exchange-alt"></i>
+            </div>
+            
+            <h2>Transaction Confirmation</h2>
+            
+            <div class="transaction-details">
+                <div class="detail-row">
+                    <span class="detail-label">Recipient:</span>
+                    <span class="detail-value" id="recipient-name">Bh**** Gyawali</span>
+                </div>
+                
+                <div class="detail-row">
+                    <span class="detail-label">Recipient eSewa ID:</span>
+                    <span class="detail-value" id="recipient-id">+9779861440203</span>
+                </div>
+                
+                <div class="detail-row">
+                    <span class="detail-label">Amount:</span>
+                    <span class="detail-value">NPR <input type="number" id="amount-input" min="10000" value="10000"></span>
+                </div>
+                
+                <div class="detail-row">
+                    <span class="detail-label">Transaction Fee:</span>
+                    <span class="detail-value">NPR 0.00</span>
+                </div>
+                
+                <div class="detail-row total">
+                    <span class="detail-label">Total Amount:</span>
+                    <span class="detail-value" id="total-amount">NPR 10000.00</span>
+                </div>
+            </div>
+            
+            <div class="transaction-message">
+                <textarea id="message-input" placeholder="Add a message (optional)"></textarea>
+            </div>
+            
+            <div class="payment-methods">
+                <h3>Payment Method</h3>
+                <div class="payment-option selected">
+                    <div class="payment-radio">
+                        <div class="radio-inner"></div>
+                    </div>
+                    <div class="payment-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="payment-text">
+                        <p>eSewa Balance</p>
+                        <p class="payment-balance" id="available-balance">NPR 40000.00</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="confirm-button" class="proceed-button">CONFIRM & PAY</button>
+            
+            <div class="terms">
+                <p>By confirming this payment, you agree to eSewa's <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Transaction Successful!</h2>
+            <p>Your payment has been processed successfully.</p>
+            <div class="transaction-receipt">
+                <div class="receipt-row">
+                    <span>Transaction ID:</span>
+                    <span id="transaction-id"></span>
+                </div>
+                <div class="receipt-row">
+                    <span>Recipient:</span>
+                    <span id="receipt-recipient"></span>
+                </div>
+                <div class="receipt-row">
+                    <span>Amount:</span>
+                    <span id="receipt-amount"></span>
+                </div>
+                <div class="receipt-row">
+                    <span>Date & Time:</span>
+                    <span id="transaction-date"></span>
+                </div>
+            </div>
+            <button id="done-button" class="proceed-button">DONE</button>
+        </div>
+    </div>
+
+    <script src="confirmation.js"></script>
+</body>
+</html>

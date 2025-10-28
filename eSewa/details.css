@@ -1,0 +1,253 @@
+/* Transaction Details styles */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding-bottom: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #1e2a38;
+}
+
+.header h1 {
+    font-size: 20px;
+    margin: 0;
+    color: white;
+}
+
+.back-button, .pdf-button, .menu-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Balance container */
+.balance-container {
+    display: flex;
+    align-items: center;
+    background-color: #2e3a48;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.balance-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #4CAF50;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-right: 15px;
+}
+
+.balance-info {
+    flex: 1;
+}
+
+.balance-info h2 {
+    margin: 0;
+    font-size: 18px;
+    color: white;
+}
+
+.balance-info p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.refresh-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Transaction container */
+.transaction-container {
+    background-color: #2e3a48;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.transaction-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.transaction-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #4CAF50;
+    margin-right: 15px;
+}
+
+.transaction-type {
+    flex: 1;
+}
+
+.transaction-type h3 {
+    margin: 0;
+    font-size: 16px;
+    color: white;
+}
+
+.transaction-type p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.transaction-amount {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.amount-negative {
+    color: #ff5252;
+}
+
+.transaction-status {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 15px;
+}
+
+.status-complete {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.divider {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 15px 0;
+}
+
+/* Transaction details */
+.transaction-details {
+    margin-bottom: 15px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.detail-label {
+    color: white;
+    font-size: 16px;
+}
+
+.detail-value {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Buttons */
+.done-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: calc(100% - 20px);
+    margin: 10px;
+}
+
+.issue-button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: calc(100% - 20px);
+    margin: 10px;
+}
+
+/* Category container */
+.category-container {
+    display: flex;
+    align-items: center;
+    background-color: #2e3a48;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.category-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-right: 15px;
+}
+
+.category-info {
+    flex: 1;
+}
+
+.category-info h3 {
+    margin: 0;
+    font-size: 16px;
+    color: white;
+}
+
+.category-info p {
+    margin: 5px 0 0 0;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.change-link {
+    color: white;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}

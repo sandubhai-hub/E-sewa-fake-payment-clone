@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eSewa Money Transfer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <button class="back-button">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <h1>Send Money</h1>
+            <button class="info-button">
+                <i class="fas fa-info-circle"></i>
+            </button>
+        </div>
+
+        <div class="balance-container">
+            <div class="balance-info">
+                <div class="wallet-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+                <div class="balance-text">
+                    <h2>NPR <span id="balance-amount">10000.00</span></h2>
+                    <p>Balance</p>
+                </div>
+            </div>
+            <div class="refresh-icon">
+                <i class="fas fa-sync-alt"></i>
+            </div>
+        </div>
+
+        <div class="recent-transfers">
+            <h3>Recent Fund Transfers</h3>
+            <div class="transfer-items">
+                <div class="transfer-item">
+                    <p class="transfer-name">SIM TV SHOP</p>
+                    <p class="transfer-amount">NPR 85.00</p>
+                </div>
+                <div class="transfer-item">
+                    <p class="transfer-name">Shree Ram Krish...</p>
+                    <p class="transfer-amount">NPR 1.00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="transfer-options">
+            <div class="option-tabs">
+                <div class="option-tab active">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Mobile Number</span>
+                </div>
+                <div class="option-tab">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email Address</span>
+                </div>
+            </div>
+            <div class="active-tab-indicator"></div>
+        </div>
+
+        <div class="input-section">
+            <label for="esewa-id">eSewa ID</label>
+            <div class="input-container">
+                <input type="number" id="esewa-id" placeholder="Enter eSewa ID" value="9861440203">
+                <button class="contacts-button">
+                    <i class="fas fa-address-book"></i>
+                </button>
+            </div>
+        </div>
+
+        <button id="proceed-button" class="proceed-button">PROCEED</button>
+
+        <div class="secure-transfer">
+            <div class="secure-icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="secure-text">
+                <h3>Secure Your Fund Transfer</h3>
+                <p>Sending Money to an unknown user? Use eScrow Service to securely transfer fund to another eSewa user.</p>
+            </div>
+        </div>
+
+        <div class="escrow-history">
+            <button class="escrow-button">ESCROW SERVICE HISTORY</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
